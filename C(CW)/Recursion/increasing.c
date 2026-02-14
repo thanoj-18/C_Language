@@ -1,0 +1,18 @@
+#include <stdio.h>
+void inc(int x, int n)
+{
+    if (x > n)
+        return;
+    printf("%d ", x);
+    inc(x + 1, n);
+    return;
+}
+int main()
+{
+    int n;
+    printf("Enter a Number : ");
+    scanf("%d", &n);
+    inc(1, n);
+
+    return 0;
+}

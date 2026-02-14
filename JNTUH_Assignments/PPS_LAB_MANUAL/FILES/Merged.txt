@@ -1,0 +1,12 @@
+This is a demo file
+to store some words 
+for the c activity
+that is to be solved by us.
+Thanks for appending the text !!
+
+THIS IS A DEMO FILE
+TO STORE SOME WORDS 
+FOR THE C ACTIVITY
+THAT IS TO BE SOLVED BY US.
+THANKS FOR APPENDING THE TEXT !!
+

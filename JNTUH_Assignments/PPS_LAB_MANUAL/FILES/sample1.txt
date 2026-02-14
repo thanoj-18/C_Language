@@ -1,0 +1,6 @@
+This is a demo file
+to store some words 
+for the c activity
+that is to be solved by us.
+Thanks for appending the text !!
+
